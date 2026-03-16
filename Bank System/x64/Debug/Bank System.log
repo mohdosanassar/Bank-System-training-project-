@@ -1,0 +1,39 @@
+﻿  45 -  Currency Exchange 06.cpp
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsUser.h(161,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+      D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsUser.h(23,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(217,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+      D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(168,12):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(178,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(179,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(180,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(415,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(428,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsTotalBalancesScreen.h(56,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsTransferScreen.h(47,56): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '45%20-%20%20Currency%20Exchange%2006.cpp')
+  
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(370,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsBankClient.h(432,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\45 -  Currency Exchange 06\clsUser.h(310,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  45 -  Currency Exchange 06.vcxproj -> D:\MyProgrammingWork\10 .  OOP as it Should Be (Applications)\45 -  Currency Exchange 06\x64\Debug\45 -  Currency Exchange 06.exe
